@@ -1,17 +1,17 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        vector<int> lastIndx(256,-1);
-        int l=0;
+        vector<int> lastIdx(256,-1);
+        int l=0,maxlen=0;
         int n=s.length();
-        int maxlen=0;
         for(int r=0;r<n;r++){
-            if(lastIndx[s[r]]>=l){
-                l=lastIndx[s[r]]+1;
-            }
-            lastIndx[s[r]]=r;
-            int length=r-l+1;
-            maxlen=max(maxlen,length);
+            if(lastIdx[s[r]]>=l)  //checks if s[r] is inside the window
+                l=lastIdx[s[r]]+1;  //if yes move left window ahead
+            lastIdx[s[r]]=r;    //store in hashmap
+            int len=r-l+1;  
+            maxlen=max(maxlen,len);
+    
+
         }
         return maxlen;
     }
