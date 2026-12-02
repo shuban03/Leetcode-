@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/shuban03/Leetcode-/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/shuban03/Leetcode-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/shuban03/Leetcode-/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/shuban03/Leetcode-/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/shuban03/Leetcode-/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/shuban03/Leetcode-/tree/master/0090-subsets-ii) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/shuban03/Leetcode-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -222,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/shuban03/Leetcode-/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/shuban03/Leetcode-/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/shuban03/Leetcode-/tree/master/0056-merge-intervals) |
 | [0215-kth-largest-element-in-an-array](https://github.com/shuban03/Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/shuban03/Leetcode-/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shuban03/Leetcode-/tree/master/0242-valid-anagram) |
@@ -327,4 +329,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/shuban03/Leetcode-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/shuban03/Leetcode-/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
