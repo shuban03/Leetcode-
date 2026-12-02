@@ -12,11 +12,11 @@ public:
         }
         
         int j = nums.size() - 1;
-        while (j >= i && nums[j] <= nums[i-1]) {
+        while (j >= i && nums[i-1]>=nums[j]) {
             j--;
         }
         
-        swap(nums[i-1], nums[j]);
-        reverse(nums.begin() + i, nums.end());        
+        swap(nums[i-1],nums[j]);
+        reverse(nums.begin()+i,nums.end());      
     }
 };
